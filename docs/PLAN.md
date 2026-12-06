@@ -213,8 +213,8 @@ Time budget: 120 minutes. Status: planned → red → green → reviewed → don
 | S7 | 502 mapping end to end, no leaks | A14, A17 | filings.service.ts | test/upstream-errors.e2e-spec.ts (6) | Lead (no code needed) | 5 min | **done** |
 | S8 | Harden and document: change-review, api-security-review, README, NOTES.md | A19 | README.md, NOTES.md, src/edgar/edgar.errors.ts | — | Lead | 10 min | **done** |
 | S10 | Dependencies: remove the dev-tooling `npm audit` advisories with up-to-date versions, only if every check stays green; otherwise keep the documented explanation | A20, A21 | package.json, package-lock.json | full suite + build + lint + audit | Lead | 15 min | **done** |
-| S11 | Transparency: publish plan, worklog, CLAUDE.md and .claude/; "How I used AI" in NOTES.md; prompt log; Co-Authored-By in commits | A19 | NOTES.md, README.md, docs/ai/ | — | Lead + user | 15 min | planned |
-| S9 | Quality gate and clean-checkout run (after commit approval) | A20, all | — | — | Lead | 10 min | planned |
+| S11 | Transparency: publish plan, worklog, CLAUDE.md and .claude/; "How I used AI" in NOTES.md; prompt log; Co-Authored-By in commits | A19 | NOTES.md, README.md, docs/ai/ | — | Lead + user | 15 min | **done** |
+| S9 | Quality gate and clean-checkout run (after commit approval) | A20, all | — | — | Lead | 10 min | **done** |
 
 ### Cut line (drop first, in this order, and record in NOTES.md "Next")
 1. A test of the limiter's exact spacing (keep the test that requests are sequential).
