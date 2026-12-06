@@ -2,6 +2,9 @@
 
 A small, read-only REST API (NestJS, TypeScript) that exposes SEC filings for Apple (AAPL), Meta (META), Alphabet (GOOGL), Amazon (AMZN), Netflix (NFLX) and Goldman Sachs (GS). It hides EDGAR's quirks behind a versioned contract (`/v1`). Data is read from SEC's submissions API and kept in memory; there is no database.
 
+## Reviewing the code
+The commits are already on `main`. To read the whole build as one diff, see [pull request #1](https://github.com/Kaayzeer/edgar-filings-api/pull/1): it compares the finished API with the starting point (the assignment and project setup). Commit by commit it follows the slices in `docs/PLAN.md`. It is for review only and will not be merged.
+
 ## Requirements
 - Node.js 26 (pinned in `.nvmrc`; with nvm: `nvm use`)
 - npm
