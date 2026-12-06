@@ -35,7 +35,7 @@ Testing: 69 unit tests and 42 e2e tests. They run offline on real, trimmed SEC r
 - TypeScript 7 (the new native compiler, a major release): the project stays on TypeScript 6, which Nest 12 scaffolds.
 
 ## What I would do next
-1. Load older pages lazily, only when a query reaches them, to make the first request for companies with long histories, like Goldman Sachs, faster.
+1. Load older pages lazily, only when a query reaches them. Against live SEC, the first Goldman Sachs request took about 8 s (all older pages, sequential at ≈ 8 req/s); later requests were served from the cache in about 20 ms.
 2. Keep serving stale cache entries while a refresh runs in the background (stale-while-revalidate), and retry SEC with backoff.
 3. Add an OpenAPI description generated from the DTOs, so customers get a machine-readable contract.
 4. Add a health endpoint, structured logging with request IDs, and metrics for SEC latency and errors.
